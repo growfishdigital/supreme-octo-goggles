@@ -1,0 +1,74 @@
+[
+  {
+    "id": "behavior-methodology",
+    "type": "Theme",
+    "label": "Behavior & Methodology",
+    "description": "Repos that change HOW Claude thinks and approaches tasks — not skills themselves, but meta-instructions that improve all downstream work",
+    "growfish_priority": 1,
+    "install_first": true,
+    "repo_count": 1
+  },
+  {
+    "id": "mega-skill-packs",
+    "type": "Theme",
+    "label": "Mega All-in-One Skill Packs",
+    "description": "Large bundles of skills you install once to get hundreds of capabilities immediately across many domains",
+    "growfish_priority": 2,
+    "install_first": true,
+    "repo_count": 5
+  },
+  {
+    "id": "curated-directories",
+    "type": "Theme",
+    "label": "Curated Lists & Directories",
+    "description": "Index repos that point to other skills — not installable skill packs themselves. Use for discovery only.",
+    "growfish_priority": 6,
+    "install_first": false,
+    "repo_count": 6
+  },
+  {
+    "id": "marketing-agency",
+    "type": "Theme",
+    "label": "Marketing & Agency Tools",
+    "description": "Skills built specifically for marketing workflows: SEO, paid ads, content, email, analytics, client reporting, CRM. Most directly relevant for Growfish.",
+    "growfish_priority": 3,
+    "install_first": false,
+    "repo_count": 8
+  },
+  {
+    "id": "social-media-content",
+    "type": "Theme",
+    "label": "Social Media Content Creation",
+    "description": "Skills for creating and managing social media content across Instagram, TikTok, LinkedIn, YouTube Shorts, Threads, Facebook. Sourced primarily from @theromanknox.",
+    "growfish_priority": 4,
+    "install_first": false,
+    "repo_count": 5
+  },
+  {
+    "id": "youtube-video",
+    "type": "Theme",
+    "label": "YouTube & Video",
+    "description": "Skills for YouTube channel management, video SEO, script writing, transcript extraction, and AI video prompt generation",
+    "growfish_priority": 5,
+    "install_first": false,
+    "repo_count": 4
+  },
+  {
+    "id": "n8n-automation",
+    "type": "Theme",
+    "label": "Automation & Workflows (n8n)",
+    "description": "Skills and MCP servers for building and managing n8n workflows via natural language. n8n is an open-source Zapier alternative.",
+    "growfish_priority": 4,
+    "install_first": false,
+    "repo_count": 3
+  },
+  {
+    "id": "knowledge-productivity",
+    "type": "Theme",
+    "label": "Knowledge Management & Productivity",
+    "description": "Skills for meeting processing, personal knowledge bases (Obsidian), Google Workspace, deep research, and cognitive tools",
+    "growfish_priority": 5,
+    "install_first": false,
+    "repo_count": 1
+  }
+]

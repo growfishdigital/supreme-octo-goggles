@@ -1,0 +1,22 @@
+[
+  {
+    "id": "theromanknox",
+    "type": "Account",
+    "label": "Roman Knox",
+    "handle": "theromanknox",
+    "github": "rediumvex",
+    "instagram_url": "https://www.instagram.com/theromanknox",
+    "instagram_followers": "280000+",
+    "topics": ["claude-code", "n8n", "automation", "social-media-ai", "cold-outreach"],
+    "community": "Knox Community on Skool (n8n library, cold outreach systems, Claude skills, weekly live sessions)",
+    "repos": [
+      "rediumvex--social-media-caption-generator-claude",
+      "rediumvex--viral-hooks-skill",
+      "rediumvex--ai-video-generator-claude",
+      "rediumvex--ai-marketing-claude",
+      "rediumvex--seo-blog-writer-claude",
+      "rediumvex--hormozi-sales-cold-outreach-claude"
+    ],
+    "notes": "Posts daily about Claude Code, n8n, and automation. All repos are production tools used on his own 280K+ account, not demos."
+  }
+]
