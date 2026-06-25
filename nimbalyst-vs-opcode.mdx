@@ -1,0 +1,186 @@
+# Nimbalyst vs Opcode: Claude Code GUI Comparison
+
+> Comparing two open-source visual companions for AI-assisted development — one a power-user workspace, the other a streamlined desktop companion.
+
+---
+
+## At a Glance
+
+| | **Nimbalyst** | **Opcode** |
+|---|---|---|
+| **Tagline** | Visual workspace for Claude Code & Codex | Elegant desktop companion for Claude Code |
+| **License** | MIT | AGPL |
+| **Price** | Free | Free (BYOK) |
+| **Agent Support** | Claude Code + OpenAI Codex | Claude Code only |
+| **Platforms** | Desktop + iOS | Desktop (Tauri 2) |
+| **GitHub Stars** | — | 21,000+ |
+| **Maintenance** | Actively maintained | Last release Aug 31, 2025 |
+| **Open Source** | Yes | Yes |
+
+---
+
+## What They Are
+
+### Nimbalyst
+
+Nimbalyst is a **visual workspace** built around running AI coding agents. It wraps Claude Code and OpenAI Codex with a rich editing environment — think visual editors, kanban session management, git worktree isolation, and planning tools like Excalidraw and mockup generators. The pitch is: your AI agents are already doing the coding, so your interface should help you *direct* them, not just chat with them.
+
+### Opcode
+
+Opcode (formerly **Claudia**) is a **desktop GUI** for Claude Code built with Tauri 2. It started as a clean chat interface for Claude Code sessions and evolved to include custom agent configuration, usage analytics, session checkpoints, and MCP server management. It was renamed from Claudia to Opcode in mid-2025 alongside a "complete revamp," but as of June 2026 the project has been silent for roughly seven months.
+
+---
+
+## Feature Deep-Dive
+
+### Session Management
+
+**Nimbalyst** treats sessions as first-class objects you actively organize:
+- Kanban board view across all active and past sessions
+- Search and resume any historical session
+- Per-session file diff tracking (exactly which files each agent read or modified)
+- Run multiple sessions in parallel without collisions
+
+**Opcode** provides:
+- Visual project browser with full session history, search, and metadata
+- Checkpoint system — create versioned snapshots at any point in a session
+- Restore or fork from any checkpoint (sessions treated like git branches)
+
+**Edge:** Nimbalyst for parallel multi-agent workflows; Opcode for deep session versioning within a single thread.
+
+---
+
+### Planning & Editing Tools
+
+**Nimbalyst** ships an entire editing layer:
+- WYSIWYG markdown editor with the agent running alongside in a side panel
+- Excalidraw diagrams built in
+- MockupLM for UI mockup generation
+- DataModelLM for designing data models
+- Visual editors for code, CSV, and more
+
+**Opcode** has no built-in planning or visual editing tools. It is focused on the interaction layer with the agent, not the artifact creation layer.
+
+**Edge:** Nimbalyst, decisively.
+
+---
+
+### Custom Agents
+
+**Opcode** has a standout custom agents system:
+- Agents defined via JSON config
+- Per-agent: system prompts, model selection (Sonnet / Opus / Haiku), temperature, tool permissions
+- Designed for creating specialized agents you reuse across projects
+
+**Nimbalyst** does not have an equivalent agent configuration builder — it works with Claude Code and Codex as they come out of the box.
+
+**Edge:** Opcode.
+
+---
+
+### Usage Analytics
+
+**Opcode** ships a full analytics dashboard:
+- Cost breakdown by model, project, and time period (daily / weekly / monthly)
+- Token analytics: input vs. output ratios
+- Visual charts with data export
+
+**Nimbalyst** does not include native usage analytics.
+
+**Edge:** Opcode.
+
+---
+
+### Git Integration
+
+**Nimbalyst** has deep git integration:
+- Visual diff viewer
+- Stage changes and manage branches from inside the workspace
+- **Git worktree support** — spin up isolated branches per session with one click, preventing file conflicts across parallel agent runs
+
+**Opcode** has no native git integration beyond what Claude Code itself provides.
+
+**Edge:** Nimbalyst.
+
+---
+
+### MCP Server Management
+
+**Opcode** manages Model Context Protocol servers from the UI:
+- Browse, enable, and configure MCP servers
+- Auto-import existing MCP configs from Claude Desktop
+
+**Nimbalyst** does not have a dedicated MCP management UI.
+
+**Edge:** Opcode.
+
+---
+
+### Multi-Agent Support
+
+**Nimbalyst** is built for parallel execution:
+- Multiple sessions run simultaneously, each isolated in its own git worktree
+- Kanban board keeps them organized at a glance
+
+**Opcode** supports multiple sessions but does not have dedicated tooling for parallel isolation.
+
+**Edge:** Nimbalyst.
+
+---
+
+### Mobile
+
+**Nimbalyst** ships an iOS app (MIT licensed).
+
+**Opcode** is desktop-only.
+
+**Edge:** Nimbalyst.
+
+---
+
+## Maintenance & Community
+
+This is the sharpest dividing line between the two tools.
+
+**Nimbalyst** is actively shipping. Given how rapidly Claude Code itself evolves, a GUI wrapper needs to keep pace — and Nimbalyst is doing that.
+
+**Opcode** hit 21,000+ GitHub stars as Claudia, which reflects genuine community love. But the last release was **August 31, 2025**, and the maintainers have not responded to issues or discussions since. For a tool that wraps a fast-moving CLI, seven months of silence is a real risk for teams depending on it.
+
+---
+
+## Who Should Use What
+
+### Choose Nimbalyst if you:
+- Run multiple AI coding sessions in parallel
+- Want visual planning tools alongside your agent (diagrams, mockups, specs)
+- Need git worktree isolation to keep parallel agent branches from conflicting
+- Want iOS access
+- Are building with both Claude Code **and** OpenAI Codex
+
+### Choose Opcode if you:
+- Want a clean, simple chat-style GUI for Claude Code with no learning curve
+- Need custom agent configurations (different models, prompts, tool permissions per agent)
+- Want detailed usage cost analytics
+- Manage MCP servers and want a UI for them
+- Are comfortable depending on a project that is currently inactive
+
+---
+
+## Summary
+
+Both tools are free, open-source, and built for developers using Claude Code. They differ in **philosophy**: Nimbalyst is a full workspace built around directing multiple agents across a project, while Opcode is a polished companion focused on the Claude Code session itself with strong agent customization and analytics.
+
+The practical question in mid-2026 is maintenance. Nimbalyst is actively developed; Opcode is not. For teams building on top of either tool, that gap matters.
+
+---
+
+*Sources:*
+- [Nimbalyst — Visual Editor for Claude Code & Codex](https://nimbalyst.com/)
+- [Nimbalyst Features](https://nimbalyst.com/features/)
+- [opcode — The Elegant Desktop Companion for Claude Code](https://opcode.sh/)
+- [GitHub: winfunc/opcode](https://github.com/winfunc/opcode)
+- [Nimbalyst vs Opcode (Claudia): Claude Code GUIs](https://nimbalyst.com/blog/nimbalyst-vs-claudia/)
+- [Best Opcode Alternative (2026) — Nimbalyst](https://nimbalyst.com/compare/opcode/)
+- [Opcode: The Revolutionary Claude Code Command Center — BrightCoding](https://blog.brightcoding.dev/2026/02/13/opcode-the-revolutionary-claude-code-command-center)
+- [Nimbalyst Review 2026 — ReviewNexa](https://reviewnexa.com/nimbalyst-review/)
+- [Claudia is now Opcode](https://claudiacode.com/)
